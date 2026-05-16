@@ -30,7 +30,7 @@ export default function HomeScreen() {
           {/* Background image */}
           <img
             src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80"
-            alt="Dia Cafe"
+            alt="Common Thread Cafe"
             className="absolute inset-0 w-full h-full object-cover"
           />
           {/* Gradient */}
@@ -56,7 +56,7 @@ export default function HomeScreen() {
                 transition={{ delay: 0.25 }}
                 className="font-serif text-cream text-2xl font-semibold mt-0.5"
               >
-                Welcome to Dia
+                Welcome to Common Thread
               </motion.h1>
             </div>
 
@@ -224,7 +224,7 @@ export default function HomeScreen() {
             <div className="absolute inset-0 p-6 flex flex-col justify-center">
               <p className="label-xs text-cream/60 mb-1">Visit the</p>
               <h3 className="font-serif text-cream text-2xl font-semibold mb-3">
-                Dia Boutique
+                Common Thread Boutique
               </h3>
               <div className="flex items-center gap-2 bg-cream/15 backdrop-blur-sm px-3 py-2
                               rounded-full w-fit border border-cream/20">
@@ -238,7 +238,7 @@ export default function HomeScreen() {
         {/* ── Footer ──────────────────────────────────────────── */}
         <div className="px-5 pb-4 text-center">
           <p className="text-espresso/25 text-[10px] tracking-widest uppercase font-light">
-            Dia · Café & Boutique
+            Common Thread · Café & Boutique
           </p>
           <p className="text-espresso/20 text-[9px] mt-0.5">
             Order here · Pay here · Pick up at the counter

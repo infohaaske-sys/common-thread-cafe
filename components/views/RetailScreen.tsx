@@ -44,12 +44,12 @@ export default function RetailScreen() {
       <div className="relative h-36 flex-shrink-0 overflow-hidden">
         <img
           src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&q=80"
-          alt="Dia Boutique"
+          alt="Common Thread Boutique"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-espresso/55 via-espresso/30 to-cream" />
         <PageHeader
-          title="Dia Boutique"
+          title="Common Thread Boutique"
           subtitle="Curated objects & wearables"
           showBack={false}
           transparent

@@ -112,10 +112,10 @@ export default function SplashScreen() {
           className="text-center"
         >
           <h1
-            className="text-cream font-serif tracking-[0.25em] uppercase text-5xl font-light"
-            style={{ letterSpacing: '0.3em' }}
+            className="text-cream font-serif text-3xl font-light text-center leading-snug"
+            style={{ letterSpacing: '0.12em' }}
           >
-            Dia
+            Common Thread
           </h1>
           <div className="flex items-center gap-3 mt-3 justify-center">
             <div className="h-px w-10 bg-honey/40" />

@@ -40,7 +40,7 @@ export default function ProfileScreen() {
               <h1 className="font-serif text-cream text-2xl font-semibold">Guest</h1>
               <div className="flex items-center gap-1.5 mt-1">
                 <div className="w-1.5 h-1.5 rounded-full bg-honey" />
-                <span className="text-honey text-xs font-medium">Dia Member</span>
+                <span className="text-honey text-xs font-medium">Common Thread Member</span>
               </div>
             </div>
           </div>
@@ -180,12 +180,13 @@ export default function ProfileScreen() {
         <div className="px-5 text-center pb-4">
           <div className="flex items-center gap-3 justify-center mb-2">
             <div className="h-px flex-1 bg-espresso/8" />
-            <span className="font-serif text-espresso/30 text-sm italic">Dia</span>
+            <span className="font-serif text-espresso/30 text-sm italic">Common Thread</span>
             <div className="h-px flex-1 bg-espresso/8" />
           </div>
           <p className="text-espresso/20 text-[10px] uppercase tracking-widest">
             Café & Boutique · Est. 2024
           </p>
+
         </div>
 
       </div>

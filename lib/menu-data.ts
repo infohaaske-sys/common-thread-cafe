@@ -481,7 +481,7 @@ export const MENU_ITEMS: MenuItem[] = [
   // ── RETAIL ────────────────────────────────────────────────────────
   {
     id: 'ret-candle',
-    name: 'Dia House Candle',
+    name: 'Common Thread Candle',
     description: 'Soy wax, hand-poured. Scents: Espresso & Amber, Cedarwood & Vanilla, Linen & Sage.',
     price: 22,
     priceRange: [18, 28],
@@ -501,7 +501,7 @@ export const MENU_ITEMS: MenuItem[] = [
   },
   {
     id: 'ret-tote',
-    name: 'Dia Tote Bag',
+    name: 'Common Thread Tote Bag',
     description: 'Heavy canvas, vegetable-dyed. Roomy, beautiful, built to last.',
     price: 24,
     priceRange: [18, 30],
@@ -521,7 +521,7 @@ export const MENU_ITEMS: MenuItem[] = [
   },
   {
     id: 'ret-top',
-    name: 'Dia Top',
+    name: 'Common Thread Top',
     description: 'Soft, relaxed-fit. Neutral earth tones. Made from organic cotton.',
     price: 12,
     priceRange: [10, 15],
@@ -531,7 +531,7 @@ export const MENU_ITEMS: MenuItem[] = [
   },
   {
     id: 'ret-pants',
-    name: 'Dia Pants',
+    name: 'Common Thread Pants',
     description: 'Wide-leg, easy-fitting. Earth palette. Wear them everywhere.',
     price: 22,
     priceRange: [12, 30],

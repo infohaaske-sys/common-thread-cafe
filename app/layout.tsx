@@ -2,13 +2,13 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Dia — Cafe & Boutique',
+  title: 'Common Thread Cafe',
   description: 'Your curated café & boutique experience',
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
-    title: 'Dia',
+    title: 'Common Thread',
   },
 }
 
